@@ -1,0 +1,1 @@
+Informatica demosu için oluşturuldu.
